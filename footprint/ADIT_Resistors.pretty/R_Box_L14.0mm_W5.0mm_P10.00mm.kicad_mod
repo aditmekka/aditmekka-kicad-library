@@ -1,0 +1,239 @@
+(footprint "R_Box_L14.0mm_W5.0mm_P10.00mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "${Value}"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ad21e2de-2e7b-4280-865b-9aba7c786b1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_Box_L14.0mm_W5.0mm_P10.00mm"
+		(at -0.15 1.05 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1934b23a-3e67-42cb-9302-881df194839f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -0.15 0.05 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8064f6ff-4984-4973-b8dd-8c20c769ad68")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -0.15 0.05 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9a384f94-eb72-4fbb-9164-7c2fb95b5fbc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -7.12 -2.62)
+		(end -7.12 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bb282087-7792-4155-a9ba-fdfe5fa358cc")
+	)
+	(fp_line
+		(start -7.12 -2.62)
+		(end 7.12 -2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7872e58a-9e86-4641-9c34-d3594f23fa08")
+	)
+	(fp_line
+		(start -7.12 2.62)
+		(end 7.12 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c4ecc1cc-bf27-46b9-a716-f83f10604359")
+	)
+	(fp_line
+		(start 7.12 -2.62)
+		(end 7.12 2.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee1c5898-22c4-4500-9cc6-906f8ba3915d")
+	)
+	(fp_rect
+		(start -7.12 -2.62)
+		(end 7.12 2.62)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "99d4d563-3956-4360-8c3e-7c5fdf4f79ed")
+	)
+	(fp_line
+		(start -7.25 -2.75)
+		(end -7.25 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c16fe3f3-f2c0-4286-b02f-d9afc79ce98e")
+	)
+	(fp_line
+		(start -7.25 2.75)
+		(end 7.25 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1d2bd3b4-e779-4953-be3a-28f99ba9753d")
+	)
+	(fp_line
+		(start 7.25 -2.75)
+		(end -7.25 -2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a5edb0b4-143c-40c0-a479-7901d75a26e5")
+	)
+	(fp_line
+		(start 7.25 2.75)
+		(end 7.25 -2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9381ce2f-051e-4ca3-948b-a62ddea9ac6d")
+	)
+	(fp_line
+		(start -7 -2.5)
+		(end -7 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d7560490-e5ab-4cc4-a58d-5756ed73e4e4")
+	)
+	(fp_line
+		(start -7 2.5)
+		(end 7 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9cb706d5-a94b-4671-a20d-537ca11a8c21")
+	)
+	(fp_line
+		(start 7 -2.5)
+		(end -7 -2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0e02e788-d1b6-41e3-bccc-52e64a806e6a")
+	)
+	(fp_line
+		(start 7 2.5)
+		(end 7 -2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "074512e8-2f5c-43c6-bbe7-f1f19da7c431")
+	)
+	(fp_text user "${Value}"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "4d5b29e7-eef8-422f-bb3a-1cfa5341ae92")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "cf515549-e7b0-443f-b7d7-aa8609914b44")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f0f8fe6f-7ee7-4a2b-ac45-9b3fc40920a2")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3b01d21b-c0c8-4b50-9329-8877f2fee514")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L14.0mm_W5.0mm_P9.00mm.step"
+		(offset
+			(xyz -4.5 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

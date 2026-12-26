@@ -1,0 +1,241 @@
+(footprint "Package_TO_SOT_THT_TO-220-3_Vertical"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4.25 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6ade7b01-f33a-468f-a8ea-6ca7cfe1ba7b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Package_TO_SOT_THT_TO-220-3_Vertical"
+		(at 0 0.99 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9873d45a-51c2-4fb3-92bf-9558a826b2e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 -0.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b193a592-45ea-4c65-b37b-ddb3c584ba31")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 -0.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "880be52c-0de7-48f1-b23d-a7041226ed8b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.11 -3.26)
+		(end 5.11 -3.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1951af1b-c027-4932-abea-0dc90a58006a")
+	)
+	(fp_line
+		(start -5.11 -1.88)
+		(end 5.11 -1.88)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a07a4a76-213d-48da-9edb-56a81cbf6ccf")
+	)
+	(fp_line
+		(start -5.11 1.36)
+		(end -5.11 -3.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4c497bd-862b-42be-af9e-64af8c89c7ed")
+	)
+	(fp_line
+		(start 4.39 -2.51)
+		(end -4.442 -2.51)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "29372c0f-5f2c-49d7-a2ed-25bab2ec6172")
+	)
+	(fp_line
+		(start 5.11 -3.26)
+		(end 5.11 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c3cd8f4-0506-4834-83d7-07a03aa98f24")
+	)
+	(fp_line
+		(start 5.11 1.36)
+		(end -5.11 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "462b53d6-e54d-43eb-b522-0f41e895be40")
+	)
+	(fp_rect
+		(start -5.25 -3.4)
+		(end 5.25 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "89e7cf67-f480-4ee5-8983-0f289037dd84")
+	)
+	(fp_line
+		(start -5 -1.88)
+		(end 5 -1.88)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "837e74fc-61ef-476e-b3c3-322e52afa9f3")
+	)
+	(fp_line
+		(start -1.85 -3.15)
+		(end -1.85 -1.88)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4069e7ed-49d8-44db-883a-e730e822ce31")
+	)
+	(fp_line
+		(start 1.85 -3.15)
+		(end 1.85 -1.88)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "abea1add-3147-473d-8b4c-94f19a3b1cad")
+	)
+	(fp_rect
+		(start -5 -3.15)
+		(end 5 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "efd4e7fb-bb36-4341-9153-4f6a7e8b4f6a")
+	)
+	(fp_text user "${Value}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a152f28b-a083-48ae-aef5-ab27172b579a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.95 0)
+		(layer "F.Fab")
+		(uuid "ba17e5c7-6391-4afb-a0d6-48a12b81137e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.49 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5c24b256-ee2d-4da4-8ba9-2b1596c8d313")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -2.54 0)
+		(size 1.905 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b3c24413-d99b-4e44-a001-dd73663a0071")
+	)
+	(pad "2" thru_hole oval
+		(at 0 0)
+		(size 1.905 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c1fbc8ad-7482-42fb-a068-b4274f8d5826")
+	)
+	(pad "3" thru_hole oval
+		(at 2.54 0)
+		(size 1.905 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "299ec01d-56ea-40a4-8a51-0c9c6cdbb5ef")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step"
+		(offset
+			(xyz -2.55 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

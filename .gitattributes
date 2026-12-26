@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------------------
+# Line-ending and diff handling for KiCad libraries and 3D CAD assets
+# ---------------------------------------------------------------------------
+
+# Normalize text files to LF in the repository
+* text=auto eol=lf
+
+# --- KiCad S-expression library files: text with LF line endings ---
+*.kicad_sym   text eol=lf
+*.kicad_mod   text eol=lf
+*.kicad_wks   text eol=lf
+sym-lib-table text eol=lf
+fp-lib-table  text eol=lf
+
+# --- Binary assets: no diff/merge, no line-ending conversion ---
+*.stl  binary
+*.3mf  binary
+*.png  binary
+*.jpg  binary
+*.pdf  binary
+
+# --- ASCII 3D interchange formats: keep as text for line-ending
+#     normalization, but skip diffs (CAD geometry makes huge, noisy diffs) ---
+*.step  text -diff
+*.stp   text -diff
+*.wrl   text -diff
+*.iges  text -diff
+*.igs   text -diff
+
+# Uppercase extension variants (e.g. 3d-models/*.STEP) for case-sensitive
+# checkouts on Linux/macOS
+*.STEP  text -diff
+*.STP   text -diff
+*.WRL   text -diff
+*.IGES  text -diff
+*.IGS   text -diff
+*.STL   binary
+*.3MF   binary
+
+# --- Optional: Git LFS tracking for large 3D formats -----------------------
+# Uncomment after running `git lfs install`. Files already committed stay in
+# Git history; migrate them with:
+#   git lfs migrate import --include="*.step,*.stp,*.wrl,*.stl,*.3mf"
+# *.step filter=lfs diff=lfs merge=lfs -text
+# *.STEP filter=lfs diff=lfs merge=lfs -text
+# *.stp  filter=lfs diff=lfs merge=lfs -text
+# *.STP  filter=lfs diff=lfs merge=lfs -text
+# *.stl  filter=lfs diff=lfs merge=lfs -text
+# *.STL  filter=lfs diff=lfs merge=lfs -text
+# *.3mf  filter=lfs diff=lfs merge=lfs -text
+# *.3MF  filter=lfs diff=lfs merge=lfs -text
+# *.wrl  filter=lfs diff=lfs merge=lfs -text
+# *.WRL  filter=lfs diff=lfs merge=lfs -text

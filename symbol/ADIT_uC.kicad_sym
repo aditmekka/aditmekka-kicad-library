@@ -1,0 +1,1218 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "AT32F403ACGUx"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -15.494 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AT32F403ACGUx"
+			(at 15.24 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ADIT_QFN:QFN-48-1EP_6x6mm_P0.4mm_EP3.2x3.2mm_ThermalVias"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://arterychip.com/download/DS/DS_AT32F403A_V2.04_EN.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "AT32 MCU"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "AT32F403ACGUx_0_1"
+			(rectangle
+				(start -15.24 -39.37)
+				(end 15.24 36.83)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "AT32F403ACGUx_1_1"
+			(pin power_in line
+				(at -5.08 39.37 270)
+				(length 2.54)
+				(name "VBAT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 13.97 0)
+				(length 2.54)
+				(name "PC13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "TAMPER-RTC" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 11.43 0)
+				(length 2.54)
+				(name "PC14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "LEXT_IN" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 8.89 0)
+				(length 2.54)
+				(name "PC15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "LEXT_OUT" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 21.59 0)
+				(length 2.54)
+				(name "PD0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "HEXT_IN" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 19.05 0)
+				(length 2.54)
+				(name "PD1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "HEXT_OUT" bidirectional line)
+				)
+			(pin input line
+				(at -17.78 31.75 0)
+				(length 2.54)
+				(name "NRST"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -41.91 90)
+				(length 2.54)
+				(name "VSSA/VREF-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 39.37 270)
+				(length 2.54)
+				(name "VDDA/VREF+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 31.75 180)
+				(length 2.54)
+				(name "PA0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "ADC1_IN0" bidirectional line)
+				(alternate "ADC2_IN0" bidirectional line)
+				(alternate "ADC3_IN0" bidirectional line)
+				(alternate "WKUP" bidirectional line)
+				(alternate "USART2_CTS" bidirectional line)
+				(alternate "TMR2_CH1" bidirectional line)
+				(alternate "TMR2_EXT" bidirectional line)
+				(alternate "TMR5_CH1" bidirectional line)
+				(alternate "TMR8_EXT" bidirectional line)
+				(alternate "UART4_TX" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 29.21 180)
+				(length 2.54)
+				(name "PA1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "ADC1_IN1" bidirectional line)
+				(alternate "ADC2_IN1" bidirectional line)
+				(alternate "ADC3_IN1" bidirectional line)
+				(alternate "USART2_RTS" bidirectional line)
+				(alternate "TMR2_CH2" bidirectional line)
+				(alternate "TMR5_CH2" bidirectional line)
+				(alternate "UART4_RX" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 26.67 180)
+				(length 2.54)
+				(name "PA2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "ADC1_IN2" bidirectional line)
+				(alternate "ADC2_IN2" bidirectional line)
+				(alternate "ADC3_IN2" bidirectional line)
+				(alternate "USART2_TX" bidirectional line)
+				(alternate "TMR2_CH3" bidirectional line)
+				(alternate "TMR5_CH3" bidirectional line)
+				(alternate "TMR9_CH1" bidirectional line)
+				(alternate "SDIO2_CK" bidirectional line)
+				(alternate "XMC_D4" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 24.13 180)
+				(length 2.54)
+				(name "PA3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "ADC1_IN3" bidirectional line)
+				(alternate "ADC2_IN3" bidirectional line)
+				(alternate "ADC3_IN3" bidirectional line)
+				(alternate "USART2_RX" bidirectional line)
+				(alternate "TMR2_CH4" bidirectional line)
+				(alternate "TMR5_CH4" bidirectional line)
+				(alternate "TMR9_CH2" bidirectional line)
+				(alternate "I2S2_MCK" bidirectional line)
+				(alternate "SDIO2_CMD" bidirectional line)
+				(alternate "XMC_D5" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 21.59 180)
+				(length 2.54)
+				(name "PA4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "DAC1_OUT" bidirectional line)
+				(alternate "ADC1_IN4" bidirectional line)
+				(alternate "ADC2_IN4" bidirectional line)
+				(alternate "USART2_CK" bidirectional line)
+				(alternate "SPI1_CS" bidirectional line)
+				(alternate "I2S1_WS" bidirectional line)
+				(alternate "SDIO2_D4" bidirectional line)
+				(alternate "USART6_TX" bidirectional line)
+				(alternate "SPI3_CS" bidirectional line)
+				(alternate "I2S3_WS" bidirectional line)
+				(alternate "SDIO2_D0" bidirectional line)
+				(alternate "XMC_D6" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 19.05 180)
+				(length 2.54)
+				(name "PA5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "DAC2_OUT" bidirectional line)
+				(alternate "ADC1_IN5" bidirectional line)
+				(alternate "ADC2_IN5" bidirectional line)
+				(alternate "SPI1_SCK" bidirectional line)
+				(alternate "I2S1_CK" bidirectional line)
+				(alternate "SDIO2_D5" bidirectional line)
+				(alternate "USART6_RX" bidirectional line)
+				(alternate "SDIO2_D1" bidirectional line)
+				(alternate "XMC_D7" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 16.51 180)
+				(length 2.54)
+				(name "PA6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "ADC1_IN6" bidirectional line)
+				(alternate "ADC2_IN6" bidirectional line)
+				(alternate "SPI1_MISO" bidirectional line)
+				(alternate "SDIO2_D6" bidirectional line)
+				(alternate "TMR3_CH1" bidirectional line)
+				(alternate "TMR8_BRK" bidirectional line)
+				(alternate "TMR13_CH1" bidirectional line)
+				(alternate "I2S2_MCK" bidirectional line)
+				(alternate "SDIO2_D2" bidirectional line)
+				(alternate "TMR1_BRK" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 13.97 180)
+				(length 2.54)
+				(name "PA7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "ADC1_IN7" bidirectional line)
+				(alternate "ADC2_IN7" bidirectional line)
+				(alternate "SPI1_MOSI" bidirectional line)
+				(alternate "I2S1_SD" bidirectional line)
+				(alternate "SDIO2_D7" bidirectional line)
+				(alternate "TMR3_CH2" bidirectional line)
+				(alternate "TMR8_CH1C" bidirectional line)
+				(alternate "TMR14_CH1" bidirectional line)
+				(alternate "SDIO2_D3" bidirectional line)
+				(alternate "TMR1_CH1C" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 3.81 0)
+				(length 2.54)
+				(name "PB0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "ADC1_IN8" bidirectional line)
+				(alternate "ADC2_IN8" bidirectional line)
+				(alternate "I2S1_MCK" bidirectional line)
+				(alternate "TMR3_CH3" bidirectional line)
+				(alternate "TMR8_CH2C" bidirectional line)
+				(alternate "TMR1_CH2C" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 1.27 0)
+				(length 2.54)
+				(name "PB1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "ADC1_IN9" bidirectional line)
+				(alternate "ADC2_IN9" bidirectional line)
+				(alternate "SPIM_SCK" bidirectional line)
+				(alternate "TMR3_CH4" bidirectional line)
+				(alternate "TMR8_CH3C" bidirectional line)
+				(alternate "TMR1_CH3C" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -1.27 0)
+				(length 2.54)
+				(name "PB2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "BOOT1" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -21.59 0)
+				(length 2.54)
+				(name "PB10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "USART3_TX" bidirectional line)
+				(alternate "I2C2_SCL" bidirectional line)
+				(alternate "I2S3_MCK" bidirectional line)
+				(alternate "SPIM_IO0" bidirectional line)
+				(alternate "TMR2_CH3" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -24.13 0)
+				(length 2.54)
+				(name "PB11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "USART3_RX" bidirectional line)
+				(alternate "I2C2_SDA" bidirectional line)
+				(alternate "SPIM_IO1" bidirectional line)
+				(alternate "TMR2_CH4" bidirectional line)
+				)
+			(pin power_in line
+				(at 0 -41.91 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 39.37 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -26.67 0)
+				(length 2.54)
+				(name "PB12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "USART3_CK" bidirectional line)
+				(alternate "CAN2_RX" bidirectional line)
+				(alternate "I2C2_SMBA" bidirectional line)
+				(alternate "SPI2_CS" bidirectional line)
+				(alternate "I2S2_WS" bidirectional line)
+				(alternate "TMR1_BRK" bidirectional line)
+				(alternate "XMC_D13" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -29.21 0)
+				(length 2.54)
+				(name "PB13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "USART3_CTS" bidirectional line)
+				(alternate "CAN2_TX" bidirectional line)
+				(alternate "SPI2_SCK" bidirectional line)
+				(alternate "I2S2_CK" bidirectional line)
+				(alternate "TMR1_CH1C" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -31.75 0)
+				(length 2.54)
+				(name "PB14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "USART3_RTS" bidirectional line)
+				(alternate "SPI2_MISO" bidirectional line)
+				(alternate "I2S2_SDEXT" bidirectional line)
+				(alternate "TMR1_CH2C" bidirectional line)
+				(alternate "TMR12_CH1" bidirectional line)
+				(alternate "XMC_D0" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -34.29 0)
+				(length 2.54)
+				(name "PB15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "SPI2_MOSI" bidirectional line)
+				(alternate "I2S2_SD" bidirectional line)
+				(alternate "TMR1_CH3C" bidirectional line)
+				(alternate "TMR12_CH2" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 11.43 180)
+				(length 2.54)
+				(name "PA8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "CLKOUT" bidirectional line)
+				(alternate "USART1_CK" bidirectional line)
+				(alternate "I2C3_SCL" bidirectional line)
+				(alternate "USBFS_SOF" bidirectional line)
+				(alternate "SPIM_CS" bidirectional line)
+				(alternate "TMR1_CH1" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 8.89 180)
+				(length 2.54)
+				(name "PA9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "USART1_TX" bidirectional line)
+				(alternate "I2C3_SMBA" bidirectional line)
+				(alternate "TMR1_CH2" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 6.35 180)
+				(length 2.54)
+				(name "PA10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "USART1_RX" bidirectional line)
+				(alternate "TMR1_CH3" bidirectional line)
+				(alternate "I2S4_MCK" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 3.81 180)
+				(length 2.54)
+				(name "PA11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "USBFS1_D-" bidirectional line)
+				(alternate "USART1_CTS" bidirectional line)
+				(alternate "CAN1_RX" bidirectional line)
+				(alternate "SPIM_IO0" bidirectional line)
+				(alternate "TMR1_CH4" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 1.27 180)
+				(length 2.54)
+				(name "PA12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "USBFS1_D+" bidirectional line)
+				(alternate "USART1_RTS" bidirectional line)
+				(alternate "CAN1_TX" bidirectional line)
+				(alternate "SPIM_IO1" bidirectional line)
+				(alternate "TMR1_EXT" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 -1.27 180)
+				(length 2.54)
+				(name "PA13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "JTMS-SWDIO" bidirectional line)
+				(alternate "PA13" bidirectional line)
+				)
+			(pin passive line
+				(at 0 -41.91 90)
+				(length 2.54)
+				(hide yes)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 39.37 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -3.81 180)
+				(length 2.54)
+				(name "PA14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "JTCK-SWCLK" bidirectional line)
+				(alternate "PA14" bidirectional line)
+				)
+			(pin bidirectional line
+				(at 17.78 -6.35 180)
+				(length 2.54)
+				(name "PA15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "JTDI" bidirectional line)
+				(alternate "SPI3_CS" bidirectional line)
+				(alternate "I2S3_WS" bidirectional line)
+				(alternate "PA15" bidirectional line)
+				(alternate "SPI1_CS" bidirectional line)
+				(alternate "I2S1_WS" bidirectional line)
+				(alternate "TMR2_CH1" bidirectional line)
+				(alternate "TMR2_EXT" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -3.81 0)
+				(length 2.54)
+				(name "PB3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "JTDO" bidirectional line)
+				(alternate "SPI3_SCK" bidirectional line)
+				(alternate "I2S3_CK" bidirectional line)
+				(alternate "PB3" bidirectional line)
+				(alternate "UART7_RX" bidirectional line)
+				(alternate "SPI1_SCK" bidirectional line)
+				(alternate "I2S1_CK" bidirectional line)
+				(alternate "SWO" bidirectional line)
+				(alternate "TMR2_CH2" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -6.35 0)
+				(length 2.54)
+				(name "PB4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "NJTRST" bidirectional line)
+				(alternate "SPI3_MISO" bidirectional line)
+				(alternate "I2S3_SDEXT" bidirectional line)
+				(alternate "PB4" bidirectional line)
+				(alternate "SPI1_MISO" bidirectional line)
+				(alternate "I2C3_SDA" bidirectional line)
+				(alternate "UART7_TX" bidirectional line)
+				(alternate "TMR3_CH1" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -8.89 0)
+				(length 2.54)
+				(name "PB5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "SPI3_MOSI" bidirectional line)
+				(alternate "I2S3_SD" bidirectional line)
+				(alternate "I2C1_SMBA" bidirectional line)
+				(alternate "SPI1_MOSI" bidirectional line)
+				(alternate "I2S1_SD" bidirectional line)
+				(alternate "CAN2_RX" bidirectional line)
+				(alternate "TMR3_CH2" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -11.43 0)
+				(length 2.54)
+				(name "PB6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "I2C1_SCL" bidirectional line)
+				(alternate "SPIM_IO3" bidirectional line)
+				(alternate "TMR4_CH1" bidirectional line)
+				(alternate "USART1_TX" bidirectional line)
+				(alternate "I2S1_MCK" bidirectional line)
+				(alternate "SPI4_CS" bidirectional line)
+				(alternate "I2S4_WS" bidirectional line)
+				(alternate "CAN2_TX" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -13.97 0)
+				(length 2.54)
+				(name "PB7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "I2C1_SDA" bidirectional line)
+				(alternate "XMC_NADV" bidirectional line)
+				(alternate "SPIM_IO2" bidirectional line)
+				(alternate "TMR4_CH2" bidirectional line)
+				(alternate "USART1_RX" bidirectional line)
+				(alternate "SPI4_SCK" bidirectional line)
+				(alternate "I2S4_CK" bidirectional line)
+				)
+			(pin input line
+				(at -17.78 26.67 0)
+				(length 2.54)
+				(name "BOOT0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -17.78 -16.51 0)
+				(length 2.54)
+				(name "PB8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "SDIO1_D4" bidirectional line)
+				(alternate "TMR4_CH3" bidirectional line)
+				(alternate "TMR10_CH1" bidirectional line)
+				(alternate "UART5_RX" bidirectional line)
+				(alternate "SPI4_MISO" bidirectional line)
+				(alternate "I2C1_SCL" bidirectional line)
+				(alternate "CAN1_RX" bidirectional line)
+				)
+			(pin bidirectional line
+				(at -17.78 -19.05 0)
+				(length 2.54)
+				(name "PB9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			
+				(alternate "SDIO1_D5" bidirectional line)
+				(alternate "TMR4_CH4" bidirectional line)
+				(alternate "TMR11_CH1" bidirectional line)
+				(alternate "UART5_TX" bidirectional line)
+				(alternate "SPI4_MOSI" bidirectional line)
+				(alternate "I2S4_SD" bidirectional line)
+				(alternate "I2C1_SDA" bidirectional line)
+				(alternate "CAN1_TX" bidirectional line)
+				)
+			(pin passive line
+				(at 0 -41.91 90)
+				(length 2.54)
+				(hide yes)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "47"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 39.37 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -41.91 90)
+				(length 2.54)
+				(hide yes)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "49"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
